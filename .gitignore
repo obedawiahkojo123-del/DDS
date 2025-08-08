@@ -1,0 +1,32 @@
+# Node modules (Next.js frontend)
+node_modules/
+.npm/
+
+# Python caches (FastAPI backend)
+__pycache__/
+*.py[cod]
+.env
+.env.local
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+.next/
+out/
+
+# System and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# DB and cache
+*.sqlite3
+*.db
+
+# Cloud configs
+railway.json
